@@ -8,3 +8,11 @@
 3. **Apply for job postings**:  As a user, I want to have the capability to upload and edit my applications to the site as many times as I'd like. This way, no limits will be implemented.
 
 4. **Receive notifications when a candidate is selected for an interview**: As a user, I want to receive several notifications pop up on the webpage so that I can be aware of a potential interview opportunity.
+
+5. **User Profile Page**: As a user, I want to have access to my user profile data so that I can modify/add any new relevant information to my profile.
+
+6. **Database Configuration**: As a user, I want to have access to store my website information in a real time database so that I can access to them all the time.
+
+7. **Login Page**: As a user, I want to enter my email address and password so that I open my account to have access to all the restricted pages of the website.
+
+8. **Sign Up page**: As a user, I want to register for an account by entering my personal information so that I can have access to all the features that the career platform provides.
