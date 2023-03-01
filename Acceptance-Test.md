@@ -1,7 +1,6 @@
 # AT-1: Create an employer account
 
 **This acceptance test is for**
-
 User Acceptance Flow:
 1.	User clicks “Sign up” button on the navigation bar in the homepage.
 2.	User clicks “Employer” button in the type of user page.
@@ -12,7 +11,7 @@ User Acceptance Flow:
 
 # AT-2: Create a Job Listing 
 
-**This acceptance test is for #**
+**This acceptance test is for **  [#46](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/46)
 
 User Acceptance Flow:
 1.	User clicks “Create a job” button on the navigation bar in the employer’s dashboard.
