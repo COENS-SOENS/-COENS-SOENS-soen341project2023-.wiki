@@ -20,5 +20,20 @@ User Acceptance Flow:
 3.	User fills in the job description.
 4.	User fills in the salary field.
 5.	User clicks “share” button under the job card.
-a.	If user forgets any field, then error message shows up.
+             a.	If user forgets any field, then error message shows up.
+
+
+# AT-3: Sign in as a user 
+
+**This acceptance test is for #**
+
+User Acceptance Flow:
+1.	User clicks "Sign in" button on the navigation bar in the homepage.
+2.	User fills in the email address and the password.
+            a. If user enters an ill-formatted email, then error message shows up.
+            b. If user forgets any field, then error message shows up.
+3.      User clicks "Sign in" button at the bottom of the login card/widget.
+4.      User directs to the dashboard.   
+
+
 
