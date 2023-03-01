@@ -11,6 +11,8 @@
 
 5. **User Profile Page**: As a user, I want to have access to my user profile data so that I can modify/add any new relevant information to my profile.
 
+6. ** Browse through job postings.**: As a user I want to browse through the available job postings according to my specifications so that I can choose which position I should apply to.
+
 6. **Database Configuration**: As a user, I want to have access to store my website information in a real time database so that I can access to them all the time.
 
 7. **Login Page**: As a user, I want to enter my email address and password so that I open my account to have access to all the restricted pages of the website.
