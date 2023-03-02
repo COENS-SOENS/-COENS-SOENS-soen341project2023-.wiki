@@ -22,7 +22,7 @@ The main points that were discussed:
 * 	Agree on the UI of the website.
 * 	Assign Story points for every user story based on each member’s experience. 
 
-**4. How we came up with story points:**
+## **4. How we came up with story points:**
 To come up with story points, we used a set of numbers from the Fibonacci series: 1, 2, 3, 5, 8, 13, 21, and so on.
 In order to plan for story points, we had to consider the following criteria: 
 * Task complexity: we wrote the description of every task and broke it do into subtasks, for example we a certain task could be lengthy, ie. has several subtasks, but easy and vice versa, another subtask that requires a lot of research, and is complex, but not very long, but generally complex subtasks should be broken into smaller ones. 
@@ -31,7 +31,7 @@ In order to plan for story points, we had to consider the following criteria:
 * Risk is a common factor to take into account when estimating the story points, uncertainties regarding a specific task could affect the time taken to accomplish it, because we also need to take into account the worst case scenario, if a task is riskier than another one, we assign to it a higher story point. 
 * At the end, by summing up the number of story points of completed tasks we got our real velocity per sprint,(expected is story points of planned tasks summed up). 
 
-**5. Risk Assessment:** 
+## **5. Risk Assessment:** 
 During this sprint, we identified two risks that need to be addressed, the first relates to the dataflow of the user profile page and the job listing, which could potentially cause data integrity issues if not properly managed. 
 The second risk pertains to data security, as we are currently storing our data in a cloud based database whose encryption level is uncertain. This raises concerns about the possibility of unauthorized access or data breaches, which could have serious consequences. 
 
