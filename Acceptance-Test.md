@@ -43,6 +43,23 @@ User Acceptance Flow:
 4.  User directs to the dashboard.
 
 
+AT-4: Upload a Resume by a Candidate
+
+**This acceptance test is for** [#36](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/36)
+
+User Acceptance Flow:
+
+1. User (Job seeker) Signs in.
+2. User clicks on the slide navbar.
+3. User clicks on the My Profile item.
+4. User will be directed to the My Profile page.
+5. User clicks on the Upload My Resume button.
+6. User selects a file from the file explorer.
+7. User receives a console alert that indicates the successful upload of the resume.
+
+
 
 
  
+***
+> 1. * 
