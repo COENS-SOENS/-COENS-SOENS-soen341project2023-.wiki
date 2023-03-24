@@ -60,7 +60,7 @@ User Acceptance Flow:
 
 # AT-5: Edit a User Profile
 
-This acceptance test is for [#19](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/19)
+**This acceptance test is for** [#19](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/19)
 
 User Acceptance Flow:
 
@@ -74,10 +74,35 @@ User Acceptance Flow:
 
 # AT-6: Logout as a user
 
-This acceptance test is for [#33](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/pull/33)
+**This acceptance test is for **[#33](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/pull/33)
 
 User Acceptance Flow:
 
 1. User Signs in.
 2. User click on the Logout button in the navbar.
 3. User redirect to the welcome page.
+
+
+# AT-7: Apply to a Job
+
+**This acceptance test is for** [#61](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/61) [#58](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/58)  [#70]( https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/pull/70)
+User Acceptance Flow:
+
+1. User (Job Seeker) Signs in.
+2. User clicks on the slide navbar.
+3. User clicks on My Job Feed item.
+4. User navigates through the list of jobs.
+5. User selects a job and clicks on it.
+6. User redirects to the job specification.
+7. User clicks on Apply button.
+8. Employer receives a notification. 
+
+
+
+
+
+
+
+
+
+
