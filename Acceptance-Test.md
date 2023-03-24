@@ -86,6 +86,7 @@ User Acceptance Flow:
 # AT-7: Apply to a Job
 
 **This acceptance test is for** [#61](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/61) [#58](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/58)  [#70]( https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/pull/70)
+
 User Acceptance Flow:
 
 1. User (Job Seeker) Signs in.
