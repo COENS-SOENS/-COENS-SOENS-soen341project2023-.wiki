@@ -74,7 +74,7 @@ User Acceptance Flow:
 
 # AT-6: Logout as a user
 
-**This acceptance test is for **[#33](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/pull/33)
+**This acceptance test is for** [#33](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/pull/33)
 
 User Acceptance Flow:
 
