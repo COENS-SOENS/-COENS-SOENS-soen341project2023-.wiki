@@ -57,3 +57,27 @@ User Acceptance Flow:
 6. User selects a file from the file explorer.
 7. User receives a console alert that indicates the successful upload of the resume.
 
+
+# AT-5 Edit a User Profile
+
+This acceptance test is for [#19](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/19)
+
+User Acceptance Flow:
+
+1. User Signs in.
+2. User clicks on the slide navbar.
+3. User clicks on the My Profile item.
+4. User will be directed to the My Profile page.
+5. User clicks on the Edit button.
+6. User edit/modify/add any relevant information.
+7. User clicks on the Save button.
+
+# AT-6: Logout as a user
+
+This acceptance test is for [#33](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/pull/33)
+
+User Acceptance Flow:
+
+1. User Signs in.
+2. User click on the Logout button in the navbar.
+3. User redirect to the welcome page.
