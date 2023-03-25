@@ -11,8 +11,7 @@
 2. **Technology**: The experience and skills of the development team can also impact the complexity score of a user story. Since the team has experience building similar dashboards and working with the required technology, we may be able to complete the task more quickly and efficiently.
 
 3. **Design and aesthetics**: The design and aesthetics of an Admin Dashboard are important to provide a good user experience. Design can be a complex task that requires both technical and aesthetic knowledge. Depending on the complexity of the design requirements, it can increase the overall complexity of the task.
-
-4.**Integration with the system**: The Admin Dashboard is likely to have integration with other parts of the system, such as data sources, and user management. The more integration points, the more complex the task. This could result in a higher complexity score.
+4. **Integration with the system**: The Admin Dashboard is likely to have integration with other parts of the system, such as data sources, and user management. The more integration points, the more complex the task. This could result in a higher complexity score.
 
 
 
