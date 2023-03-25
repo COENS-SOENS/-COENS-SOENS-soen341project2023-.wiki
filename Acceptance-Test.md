@@ -98,8 +98,34 @@ User Acceptance Flow:
 7. User clicks on Apply button.
 8. Employer receives a notification. 
 
+# AT-9: Employer Modify their profile by uploading a new company logo. 
+
+**This acceptance test is for [#71](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/120)**
+
+User Acceptance Flow:
+
+1. User Signs in.
+2. User clicks on the slide navbar.
+3. User clicks on the My Profile item.
+4. User will be directed to the My Profile page.
+5. User clicks upload company's logo.
+6. User clicks on the Save button.
+7. Company's logo is updated. 
 
 
+# AT-10: Apply to a Job
+**This acceptance test is for [#62](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/62)** 
+
+User Acceptance Flow:
+
+1. User Signs in.
+2. User clicks on the slide navbar.
+3. User clicks on a job posting from the list of jobs. 
+4. User will be directed to the job post page.
+5. User clicks on save button.
+6. User is directed to the list of jobs table.
+7.  User clicks on saved job from the sidebar. 
+8. user is directed to a page with all their saved jobs. 
 
 
 
