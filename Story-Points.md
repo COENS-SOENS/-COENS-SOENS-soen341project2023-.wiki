@@ -4,3 +4,15 @@
 2. **Familiarity with the technology**: the team is already familiar with the technology stack required to build the Admin Profile Page, we are able to complete the task quickly and efficiently.
 
 3. **Limited impact on the rest of the system**: the Admin Profile Page does not need to interact with other parts of the system in a complex way, it is a relatively isolated task. This makes it easier to complete without introducing significant complexity into the project as a whole.
+
+### Create Admin Dashboard Page: 5 story points
+1. **Complexity**: The creation of the Admin Dashboard is a more complex task than creating an Admin Profile Page, as it typically involves more advanced functionality and integrations with other parts of the system. The complexity of the task can increase if the Dashboard needs to display a lot of information, have a complex navigation structure, or require user interaction with data. Therefore, based on the potential complexity of the task, 5 story points can be a reasonable estimate.
+
+2. **Technology**: The experience and skills of the development team can also impact the complexity score of a user story. Since the team has experience building similar dashboards and working with the required technology, we may be able to complete the task more quickly and efficiently.
+
+3. **Design and aesthetics**: The design and aesthetics of an Admin Dashboard are important to provide a good user experience. Design can be a complex task that requires both technical and aesthetic knowledge. Depending on the complexity of the design requirements, it can increase the overall complexity of the task.
+
+4.**Integration with the system**: The Admin Dashboard is likely to have integration with other parts of the system, such as data sources, and user management. The more integration points, the more complex the task. This could result in a higher complexity score.
+
+
+
