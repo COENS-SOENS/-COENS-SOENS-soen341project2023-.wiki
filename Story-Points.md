@@ -14,4 +14,8 @@
 4. **Integration with the system**: The Admin Dashboard is likely to have integration with other parts of the system, such as data sources, and user management. The more integration points, the more complex the task. This could result in a higher complexity score.
 
 
+### Notify Users Using Emails : 8 story points. 
+1. **Complexity**: Sending notifications to the user when they have been selected for an interview can be done through several techniques, one technique is by sending firebase push notifications, which was at first investigated, but unfortunately the developer was not able to properly configure it, then, another method was consulted, OneSignalPushNotification, again, this method did not solve the issue, thus the developer opted for emailJs. 
+
+2. **Technology**: The person assigned to this task is not experienced 
 
