@@ -1,4 +1,4 @@
-### Create Admin Profile Page: 1 story point
+### Create Admin Profile Page: 2 story points
 1. **Minimal functionality**: the Admin Profile Page require basic functionality, such as displaying user information and allowing basic account management tasks. There are no complex features or integrations required, the task is straightforward and easy to complete.
 
 2. **Familiarity with the technology**: the team is already familiar with the technology stack required to build the Admin Profile Page, we are able to complete the task quickly and efficiently.
