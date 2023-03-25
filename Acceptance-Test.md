@@ -98,6 +98,15 @@ User Acceptance Flow:
 7. User clicks on Apply button.
 8. Employer receives a notification. 
 
+# AT-8: Notify Users if selected for an interview.
+
+**This acceptance test is for [#104](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/104)**
+
+User acceptance flow: 
+
+1. A user creates an account with a valid email address.
+2. Employer selects candidates who applied to their job by clicking on the Select candidate button.
+3. User receives an email that notifies them that they have been selected for an interview. 
 # AT-9: Employer Modify their profile by uploading a new company logo. 
 
 **This acceptance test is for [#71](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/120)**
@@ -126,7 +135,6 @@ User Acceptance Flow:
 6. User is directed to the list of jobs table.
 7.  User clicks on saved job from the sidebar. 
 8. user is directed to a page with all their saved jobs. 
-
 
 
 
