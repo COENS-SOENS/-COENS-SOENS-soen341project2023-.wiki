@@ -12,7 +12,7 @@ Frew Weldemariam | Software Engineering | ✔
 **3. AGENDA’S MAIN ITEMS:**
 Sprint 3’s retrospective and Sprint 4’s planning.  
 The main points that were discussed:
-* 	Going over sprint 2’s backlog and identifying finished tasks and un-finished tasks. 
+* 	Going over sprint 3’s backlog and identifying finished tasks and un-finished tasks. 
 * 	Figure out how to make GitHub Actions work.
 * 	Each member should attempt to make the acceptance tests function.   
 * 	Fix any bugs found during the completion of the front-end.
