@@ -44,12 +44,11 @@ Frew Weldemariam | Software Engineering | ✔
 **3. AGENDA’S MAIN ITEMS:**
 Sprint 3’s retrospective and Sprint 4’s planning.  
 The main points that were discussed:
-* 	Going over sprint 3’s backlog and identifying finished tasks and un-finished tasks. 
-* 	Figure out how to make GitHub Actions work.
-* 	Each member should attempt to make the acceptance tests function.   
-* 	Fix any bugs found during the completion of the front-end.
-* Figure out why sometimes the code pushed isn't saving the user data in the database.
-* 	Identify tasks with higher priorities and plan for the deadline of sprint 3 such as finalizing the employer profile page.
-* 	Complete the list of available jobs by changing the layout from table to cards.
-* 	Plan ahead for sprint 4 and its milestones.
-* 	Complete all the current issues and pull requests by the deadline.
+* Going over sprint 3’s backlog and identifying finished tasks and un-finished tasks: each team-member has discussed their progress, and any troubles they might have. 
+* Figure out how to make GitHub Actions work: following the TA's advice, we'll be using GitHub actions, because it's simpler user friendly. 
+* Each member should attempt to make the acceptance tests function: one of the requirements of sprint 3, is to do acceptance tests, they would help the developer determine whether their product meets the user's requirements and detect any errors/bugs, but also, how to use the product.    
+* Fix any bugs found during the completion of the front-end: fixed several routing issues, two team-members had the same branches open but with different issues, we had to investigate it, it turns out it's a typo in the name. 
+* Identify tasks with higher priorities and plan for the deadline of sprint 3 such as finalizing the employer profile page.
+* Complete the list of available jobs by changing the layout from table to cards.
+* Plan ahead for sprint 4 and its milestones: for sprint 4, the project should be finalized, and automated tests should be done for every features developed. 
+* Complete all the current issues and pull requests by the deadline: make sure to sync with main, and merge everything to the main branch before the deadline. 
