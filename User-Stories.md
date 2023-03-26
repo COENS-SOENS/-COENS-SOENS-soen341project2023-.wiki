@@ -27,4 +27,13 @@
 
 14. **Notify Students**: As a student I want to be notified when new positions are available on the platform so that I can apply.
 
+15. **Differentiate Job Applied to** : As a user, I would like to be able to be able to differentiate jobs that I have not yet applied for form jobs that I have so that don't browse again over applied jobs. 
+
+16. **Manage submitted issues to the website** : As an admin, I want to be able to manage the submitted bugs and issues faced by the users.
+
+17. **Search bar for the jobs**: As a user, I want to be able to search for a specific job so I can easily find the job that interests me.
+
+18. **List of all the website's users**: As an admin, I want to be able to view all the users registered with the website so I can easily manage them.
+
+19. **Edit posts as an Admin**: As an admin, I want to have the right to edit the job posts so I can make sure all the posts follow the right guidelines of the website.
 
