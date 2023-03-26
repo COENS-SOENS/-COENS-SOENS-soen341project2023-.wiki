@@ -27,4 +27,12 @@
 
 2. **Technology**: The experience of the team has impacted the complexity of the user story. As most of the team members were not aware of the firebase quotas. Hence, they spent a lot of time trying to figure out how to improve the code. In addition to introducing many new concepts used in web development that have been used for the project. 
 
-3.  **Breakdown user stories**: The user story has been broken into many subtasks to have a structured design. Starting from a rough sketch to determine the UI, to final touches to finalize the page. 
+3.  **Breakdown user stories**: The user story has been broken into subtasks to have a structured design. Starting from a rough sketch to determine the UI, to final touches to finalize the page. 
+
+### Employer Profile Page: 8. 
+
+1. **Complexity**: the Employer Profile Page requires basic functionality, such as displaying employer's information and allowing basic operations such as uploading the logo, changing the email address, as well as the company's name. The complex part is updating the employer's info on all documents in the database when any changes are made.
+
+2. **Technology**: the team is already familiar with the technology stack required to build the employer's Profile Page, since we are using the same styling used for the job seekers. 
+
+3. **Breakdown user stories**: the employer's Profile Page has been broken into subtasks to have a structured design. Starting from a rough sketch to determine the UI, to final touches to finalize the page. 
