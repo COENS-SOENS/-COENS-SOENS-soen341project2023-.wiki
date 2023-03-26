@@ -1,0 +1,1 @@
+During this sprint, we identified two risks that need to be addressed, the first relates to the dataflow of the applicants saved jobs, because when a user saves jobs to their list of jobs, he/she should be able to have the jobs saved with all their details. 
