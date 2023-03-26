@@ -17,6 +17,7 @@
 ### Notify Users Using Emails : 8 story points. (in progress)
 1. **Complexity**: Sending notifications to the user when they have been selected for an interview can be done through several techniques, one technique is by sending firebase push notifications, which was at first investigated, but unfortunately the developer was not able to properly configure it, then, another method was consulted, OneSignalPushNotification, again, this method did not solve the issue, thus the developer opted for emails. 
 
-2. **Technology**: The experience and skills of the team has impacted the complexity score of this user story. Since the team has less experience regarding this feature, we assigned 8 story points. 
+2. **Technology**: The experience and skills of the team has impacted the complexity score of this user story. Since the team has less experience regarding this feature, if the team had more experience or has done this task before in one of the previous projects, then it could be done in a short period, with less effort, but in our case, it's the inverse that's why we assigned 8 story points. 
 
+3. **Breakdown user stories**:In order to determine the user stories, this task was divided into subtask, first, configure the emailjs account, create a button, configure the email's template and finally configure the task. 
 
