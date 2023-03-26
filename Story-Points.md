@@ -21,3 +21,10 @@
 
 3. **Breakdown user stories**:In order to determine the user stories, this task was divided into subtask, first, configure the emailjs account, create a button, configure the email's template and finally configure the task. 
 
+### Saved Jobs Page : 8 story points.
+
+1. **Complexity**: Saving the jobs of every user requires the usage of both backend and frontend. Backend for generating the queries and fetching them from the database. Since we are using firebase (free plan), we have a certain quotas we should not be exceeding when fetching data. Hence, the code to fetch data from the database has been improved many times to keep the number of read operations minimal. 
+
+2. **Technology**: The experience of the team has impacted the complexity of the user story. As most of the team members were not aware of the firebase quotas. Hence, they spent a lot of time trying to figure out how to improve the code. In addition to introducing many new concepts used in web development that have been used for the project. 
+
+3.  **Breakdown user stories**: The user story has been broken into many subtasks to have a structured design. Starting from a rough sketch to determine the UI, to final touches to finalize the page. 
