@@ -29,7 +29,7 @@
 
 3.  **Breakdown user stories**: The user story has been broken into subtasks to have a structured design. Starting from a rough sketch to determine the UI, to final touches to finalize the page. 
 
-### Employer Profile Page: 8. 
+### Employer Profile Page: 8 story points. 
 
 1. **Complexity**: the Employer Profile Page requires basic functionality, such as displaying employer's information and allowing basic operations such as uploading the logo, changing the email address, as well as the company's name. The complex part is updating the employer's info on all documents in the database when any changes are made.
 
