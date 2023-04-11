@@ -14,6 +14,7 @@ Frew Weldemariam | Software Engineering | x
  
 The main points that were discussed:
 
+* Discuss Priorities of tasks.
 * Divide tasks among group members each member chose to continue on what they were working on in the previous sprint and enhance their features. 
 * Agreed to use GitHubActions instead of Travis as a automatic testing tool. 
 * Solve merge conflicts. 
@@ -21,7 +22,6 @@ The main points that were discussed:
 * Agreed on finalizing the code my the end of the sprint. 
 * Code refactoring: always clean up the code and refactor it so that when submitting the final project we won't spend a lot of time finalizing the project. 
 * Added one extra features, the services page, that displays the services our website provides to its clients. 
-
 
 
 
@@ -38,3 +38,11 @@ Thaneekan Thankarajah | Software Engineering | ✔
 Frew Weldemariam | Software Engineering | x
 
 **3. AGENDA’S MAIN ITEMS:**
+* Going over sprint 4's backlog and identifying finsihed tasks and un-finished tasks: each team-member has discussed their progress and any troubles they might have. 
+* Finish all the acceptance tests: one of the requirements for this sprint, and the project is to have all the acceptance tests. 
+*  Use SonarLite or Deepscan to discover bugs/errors and fix them. 
+* Prepare demo slides: a demo has been scheduled for April 12th, where are asked to discuss our project's goals, it's business plan, overall architecture, framework used to implement the substantial features, and the lesson learned. 
+* Close all the finished issues: closing an issue on GitHub determines that it has been accomplished, and properly implemented. 
+* Finish acceptance tests for all features: to ensure that our software product meets the qualities and the client/stakeholders's requirements, and their expectations, they are tests done to see the product from the user's perspective, they also used to improve the communication and collaborations between team-members and reduce the work costs. 
+* Discuss what should be written in the report: the report is a release summary that summarizes all the features/technologies used to develop the product, as we know, documentation is crucial is the development of a software product.
+* Decide who's presenting what: divided the presentation topic's among group members, and decided practiced for a demo. 
