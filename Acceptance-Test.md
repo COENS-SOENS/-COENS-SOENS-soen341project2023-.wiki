@@ -137,7 +137,17 @@ User Acceptance Flow:
 8. user is directed to a page with all their saved jobs. 
 
 
+# AT-11: Access the Job Feed
+**This acceptance test is for [#61](https://github.com/COENS-SOENS/-COENS-SOENS-soen341project2023-/issues/61)**
 
+User Acceptance Flow:
 
+1. Job seeker (user) clicks on Sign in button on the navigation bar
+2. Job seeker (user) Signs in by filling out the required fields.
+3. User will be directed to the list of job postings.
+4. User will navigate through the postings cards.
+5. User selects a job posting.
+6. User directs to the job posting information.
+7. User can choose to apply to the job by clicking on the Apply button.
 
 
