@@ -14,14 +14,15 @@ Frew Weldemariam | Software Engineering | x
  
 The main points that were discussed:
 
-* Discuss Priorities of tasks.
+* During the meeting, we discussed the task priorities for the current sprint. This discussion enabled us to identify the most critical tasks that need to be addressed first, allowing us to make the most efficient use of our time and resources. Optimising our productivity and achieving our project goals within a specified timeframe can be accomplished by prioritizing our tasks effectively.
 * Divide tasks among group members each member chose to continue on what they were working on in the previous sprint and enhance their features. 
 * Agreed to use GitHubActions instead of Travis as a automatic testing tool. 
 * Solve merge conflicts. 
 * Frequently sync with main, because we had a hard time when merging with main at the end of the sprint. 
-* Agreed on finalizing the code my the end of the sprint. 
+* Agreed on finalizing the code my the end of sprint 4. 
 * Code refactoring: always clean up the code and refactor it so that when submitting the final project we won't spend a lot of time finalizing the project. 
-* Added one extra features, the services page, that displays the services our website provides to its clients. 
+* Our website has been updated with a new feature - the services page. The information presented on this page provides a concise and clear description of the various services offered by our website to its clients. By providing a comprehensive overview of our services, we hope to improve the user experience and facilitate our clients' understanding of the value of our website.
+* Introduction to bug finder, either deepscan or sonarlite: these two tools are crucial to find bugs, help us cleanup the code before the final submission, by using SonarLite or DeepScan we can ensure that our code meets the high quality standards, it can also suggest any code refactoring/optimization. 
 
 
 
